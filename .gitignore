@@ -1,0 +1,17 @@
+# Windows
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.tmp
+*.bak
+*.old
+*.log
+
+# Altium Designer temporary files
+History/
+__Previews/
+*.PrjPcbStructure
